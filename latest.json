@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "url": "https://github.com/mistuhshank/BLD_YTD_OPTIMIZER-releases/releases/latest",
-  "notes": "Cars are now only linked under shared YTDs (dictionaries the game's own vehicles.meta files use as the parent of 2+ others), never under another car's own YTD, to prevent conflicts.",
-  "installer": "https://github.com/mistuhshank/BLD_YTD_OPTIMIZER-releases/releases/download/v1.6.0/BLD_YTD_OPTIMIZER-1.6.0-x64.msi",
-  "sha256": "9765148e55bb0308475dce995803375df0bfa83fc8d00f5a69e13510ce26de2b"
+  "notes": "Linking now gives a car one shared YTD with its vanilla parents above it. Vanilla dictionaries are never re-parented, and old stacked chains are flattened when a car is linked again.",
+  "installer": "https://github.com/mistuhshank/BLD_YTD_OPTIMIZER-releases/releases/download/v1.6.1/BLD_YTD_OPTIMIZER-1.6.1-x64.msi",
+  "sha256": "cb89ee68e35e790d46d1ce3ee4e904cee66ce8f6be57ed2707a077bcea3cce49"
 }
